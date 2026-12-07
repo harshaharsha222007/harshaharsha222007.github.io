@@ -1,16 +1,30 @@
-# React + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+# Harsha's Personal Portfolio
 
-Currently, two official plugins are available:
+Welcome to my personal portfolio website!
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## About Me
+I am a Computer Science student at SRM Institute of Science and Technology. I am interested in programming, data analysis, web development and DevOps.
 
-## React Compiler
+## Technical Skills
+- Python
+- SQL
+- C
+- React
+- Git and GitHub
+- Docker
+- GitHub Actions
+- NGINX
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Projects
+1. Exploratory Data Analysis
+2. Dockerized EDA Project
+3. React and NGINX Application
+4. GitHub Actions Docker Build Automation
 
-## Expanding the Oxlint configuration
+## Workshops
+- Geneyses – AI x Data x Security
+- AI Impact Chennai 2026
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Contact
+GitHub: https://github.com/harshaharsha222007
