@@ -13,6 +13,7 @@ function App() {
           <a href="#home">Home</a>
           <a href="#about">About</a>
           <a href="#skills">Skills</a>
+          <a href="#workflow">Workflow</a>
           <a href="#projects">Projects</a>
           <a href="#contact">Contact</a>
         </div>
@@ -61,11 +62,41 @@ function App() {
           <span>Git & GitHub</span>
           <span>Docker</span>
           <span>GitHub Actions</span>
+          <span>YAML</span>
+          <span>CI/CD</span>
+          <span>Workflow Automation</span>
           <span>NGINX</span>
         </div>
       </section>
 
       {/* Projects Section */}
+      {/* GitHub Actions Workflow Section */}
+<section id="workflow" className="section">
+  <h2>GitHub Actions & Workflow Automation</h2>
+
+  <p>
+    Learned to create automated workflows using GitHub Actions.
+    Practised workflow triggers, jobs, steps, actions,
+    permissions, and automated build and deployment.
+  </p>
+
+  <div className="skills-list">
+    <span>name</span>
+    <span>on</span>
+    <span>push</span>
+    <span>pull_request</span>
+    <span>branches</span>
+    <span>workflow_dispatch</span>
+    <span>jobs</span>
+    <span>runs-on</span>
+    <span>steps</span>
+    <span>uses</span>
+    <span>with</span>
+    <span>needs</span>
+    <span>permissions</span>
+    <span>concurrency</span>
+  </div>
+</section>
       <section id="projects" className="section">
         <h2>My Projects</h2>
 
