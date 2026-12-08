@@ -6,7 +6,7 @@ function App() {
     <div className="portfolio">
 
       {/* Navigation */}
-      <nav className="navbar">
+      
         <h2>Harsha.</h2>
 
         <div className="nav-links">
